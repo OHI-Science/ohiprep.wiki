@@ -1,3 +1,5 @@
+Instructions for installing software needed for `ohidata`.
+
 ## Git
 ### Git on Windows
 * Download [latest git installer](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
