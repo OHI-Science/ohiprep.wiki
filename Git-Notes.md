@@ -1,0 +1,1 @@
+* [git ignores empty directories](http://stackoverflow.com/questions/3030230/does-git-ignore-empty-folders)
