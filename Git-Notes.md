@@ -39,5 +39,10 @@ Here's an example of simple text entered as Markdown on left and rendered as a w
 Here's how R code can be inserted and output rendered as chunks within the formatted text.
 ![markdownChunk](http://www.rstudio.com/images/docs/markdownChunk.png)
 
+There's even the capability to render a live [R Markdown presentation](http://www.rstudio.com/ide/docs/presentations), instead of a static PowerPoint.
+
+This is all in accordance with this Data, Analysis, Presentation view in which Presentation can refer to an article, report, presentation or website, as presented in [Reproducible Research with R and RStudio](http://christophergandrud.github.io/RepResR-RStudio/).
+
+![file layout](https://raw.github.com/OHI-Science/ohidata/master/wiki/img/Gandrud2013_ReproducibleResearchRstudio_cover.png)
 
 
