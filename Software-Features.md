@@ -27,7 +27,16 @@ A new "Rendered" button has been added to view differences between versions of a
 
 ## RStudio
 
-RStudio not only provides a free cross platform integrated development environment for coding in R, it also can act as an editor for Markdown to quickly provide formatting capabilities within plain text documents.
+RStudio not only provides a coding interface to R, it can also act as a text editor and Git client, all within one integrated development environment.
+
+### RStudio and Git integration
+
+One of the beauties of using RStudio is that you can check code in and out of GitHub all within the same interface.
+
+![rstudio git](http://nicercode.github.io/git/img/rstudio-on-init.png)
+
+For more, see [RStudio Version Control])(https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN) and [Git basics with RStudio](http://nicercode.github.io/git/rstudio.html).
+
 
 ### Using R Markdown with RStudio
 
