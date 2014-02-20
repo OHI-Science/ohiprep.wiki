@@ -10,6 +10,8 @@ Follow [**Set Up Git**](https://help.github.com/articles/set-up-git) instruction
 
 ## GitHub
 
+Download GitHub from http://github.com.
+
 ## RStudio
 
 Go to menu File > New Project... > Version Control > Git and enter URL https://github.com/OHI-Science/ohigit, ohigit and reasonable location on your computer like:
