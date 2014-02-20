@@ -1,6 +1,8 @@
 Accessing data files:
 
-1. **in code** to determine the root directory based on OS (like [here](https://github.com/bbest/ohicore/blob/master/inst/extdata/data_create.R#L18-L200)), which I can turn into an easy to use function that would supply the prefix to any paths subsequently set in the code
+1. **in code** to determine the root directory based on OS (like [here](https://github.com/bbest/ohicore/blob/master/inst/extdata/data_create.R#L18-L200)), which I can turn into an easy to use function that would supply the prefix to any paths subsequently set in the code.
+
+  * TODO: come up with analog to cross-platform setup.sh of Darren's flow script.
 
 1. **on network**
 
