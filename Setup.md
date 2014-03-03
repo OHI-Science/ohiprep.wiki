@@ -1,4 +1,4 @@
-Instructions for installing software needed for `ohidata`.
+Instructions for installing software needed to use GitHub and RStudio with OHI-Science repositories.
 
 ## Git
 
