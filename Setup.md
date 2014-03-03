@@ -41,13 +41,14 @@ Go to menu File > New Project... > Version Control > Git and enter URL, director
 
 Once you're done, you should then see an extra **Git** pane in RStudio like:
 
-![git pane](https://github.com/OHI-Science/ohiprep/blob/master/wiki/img/rstudio_git_commit.jpg)
+![git pane](https://raw.github.com/OHI-Science/ohiprep/master/wiki/img/rstudio_git_commit.jpg)
 
-You can then **Commit** changes to your local repository. Don't forget to **Push** these commits to the remote repository (ie GitHub).
+You can then **Commit** changes to your local repository. Don't forget to also **Push** these commits to the remote repository (ie GitHub).
 
 If upon executing a Push, you see an error like this (particularly on Mac), then you need to [setup your Git identity](#wiki-setup-identity):
 
-```{bash}
-error: unable to read askpass response from 'rpostback-askpass' fatal: could not read Username for 'https://github.com': Device not configured
+```
+error: unable to read askpass response from 'rpostback-askpass'
+fatal: could not read Username for 'https://github.com': Device not configured
 ```
 
