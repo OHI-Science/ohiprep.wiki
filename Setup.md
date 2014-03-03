@@ -1,6 +1,9 @@
 Instructions for installing software needed to use versioning, files and servers associated with OHI.
 
-See also the [ohiprep README](https://github.com/OHI-Science/ohiprep/blob/master/README.md) for an overview of files managed as: 1) `text` files versioned with **GitHub**, and 2) other `binary` files backed up and accessed on the file server **neptune.nceas.ucsb.edu**.
+See also the [ohiprep README](https://github.com/OHI-Science/ohiprep/blob/master/README.md) for an overview of files managed as:
+
+1. `text` files versioned with **GitHub**, and 
+2. `binary` other files backed up and accessed on the file server **neptune.nceas.ucsb.edu**.
 
 ##### Table of Contents
 * [Versioning](#versioning)
