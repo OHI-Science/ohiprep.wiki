@@ -1,15 +1,35 @@
 Instructions for installing software needed to use GitHub and RStudio with OHI-Science repositories.
 
+##### Table of Contents
+* [Versioning](#versioning)
+  - [Git](#git)
+    + [Git on Windows](#git_windows)
+    + [Setup Git Identity](#git_identity)
+  -  [GitHub](#github)
+    + [Sign up for GitHub](#github_signup)
+    + [Install GitHub](#github_install)
+    + [Fork a Repository](#github_fork)
+* [UCSB Specific Access](#ucsb)
+  -  [Neptune Linux File Server](#mount)
+    + [VPN for offsite](#vpn) 
+  - [RDP to Vulcan Windows Server for ArcGIS, etc](#rdp)
+
+<a name="versioning"/>
+# Versioning
+
+<a name="git"/>
 ## Git
 
 * [**Install Git**](http://git-scm.com/downloads)
 
+<a name="git_windows"/>
 ### Git on Windows
 
 When running the Windows installer, all default options are fine except "Adjusting your PATH environment", which you should select "_**Run Git and included Unix tools from the Windows Command Prompt**_" for RStudio's git tab to fully work.
   ![](https://raw.github.com/OHI-Science/ohigit/master/wiki/img/git_install_windows_pathutils.png)
 
-### Setup Identity
+<a name="git_identity"/>
+### Setup Git Identity
 
 Per the [git documentation](http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup#Your-Identity): "This is important because every Git commit uses this information, and it’s immutably baked into the commits you pass around." Launch Terminal in Mac or go to command line in Windows (Start > Run > cmd) and substitute John Doe with your info:
 
@@ -25,16 +45,20 @@ You can check settings with the following:
 git config --list
 ```
 
+<a name="github"/>
 ## GitHub
 
-### Sign up
+<a name="github_signup"/>
+### Sign up for GitHub
 
 Sign up for GitHub at http://github.com. 
 
-### Install
+<a name="github_install"/>
+### Install GitHub
 
 [Download GitHub](https://help.github.com/articles/set-up-git) and install specific to your operating system.
 
+<a name="github_fork"/>
 ### Fork a Repository
 After signing in, visit a GitHub repository, such as [ohicore](https://github.com/OHI-Science/ohicore) or [ohiprep](https://github.com/OHI-Science/ohiprep) and [fork](https://help.github.com/articles/fork-a-repo) your own copy.
 
@@ -59,3 +83,46 @@ error: unable to read askpass response from 'rpostback-askpass'
 fatal: could not read Username for 'https://github.com': Device not configured
 ```
 
+<a name="ucsb"/>
+# UCSB Specific Access
+
+<a name="mount"/>
+## Neptune Linux File Server
+
+To connect to the binary (non-text) non-versioned (but backed up) files related to [ohiprep](https://github.com/OHI-Science/ohiprep), you will need access to the file server `neptune.nceas.ucsb.edu`. Presuming you have been granted an account by BB on neptune, you can mount the file shares locally at NCEAS or with a virtual private network (VPN) connection offsite.
+
+On Mac, Finder application, Go menu, Connect to Server...:
+
+```
+smb://neptune.nceas.ucsb.edu/data
+smb://neptune.nceas.ucsb.edu/local
+```
+
+On Windows, [map a network drive](http://www.wikihow.com/Map-a-Network-Drive) to:
+
+```
+\\neptune.nceas.ucsb.edu\data
+\\neptune.nceas.ucsb.edu\local
+```
+
+**Note**: The above file shares are _read-only_. To use _read and write_ shares, suffix with `_edit`, eg `\\neptune.nceas.ucsb.edu\data_edit`.
+
+<a name="vpn"/>
+### VPN for offsite 
+
+Mount shares on `neptune.nceas.ucsb.edu` from any online connection outside NCEAS and get access to UCSB subscribed journals online using the UCSB virtual private network (VPN), which requires:
+   - [UCSBNetID](http://www.identity.ucsb.edu/customers/provisioning/) with [affiliate option](http://www.identity.ucsb.edu/customers/affiliates/)
+   - [UCSB VPN client software](http://www.oit.ucsb.edu/network_services/VPN_service/get_connected.asp)
+
+
+<a name="rdp"/>
+## RDP to Vulcan Windows Server for ArcGIS, etc
+
+You can use Vulcan to run remote Windows processes, particularly for ArcGIS and RStudio, or for just quickly browsing Neptune's files (since the servers are connected with high bandwidth). You will need to have been granted an account by BB and use the latest Remote Desktop Client software.
+
+* Mac: [Microsoft Remote Desktop app for Mac](https://itunes.apple.com/us/app/microsoft-remote-desktop/id715768417?mt=12)
+* Windows: the Remote Desktop Client comes with all Microsoft operating systems.
+
+Here's an example connection in the Mac RDP client:
+
+![Mac RDP connection](https://raw.github.com/OHI-Science/ohiprep/master/wiki/img/rdp_mac_vulcan.png)
