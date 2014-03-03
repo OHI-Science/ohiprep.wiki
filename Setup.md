@@ -70,6 +70,9 @@ After signing in, visit a GitHub repository, such as [ohicore](https://github.co
 
 ![fork github](https://raw.github.com/OHI-Science/ohiprep/master/wiki/img/github_forking.jpg)
 
+### Clone in Desktop
+Click on the bottom right to save this fork to your machine. Make a folder close to your home directory for your GitHub repositories (perhaps named 'GitHub-yourUserName').
+
 ## RStudio
 
 Go to menu File > New Project... > Version Control > Git and enter URL, directory and containing folder.  (In example below be sure to substitute 'OHI-Science' with your GitHub username and 'ohigit' with the forked github repository.)
