@@ -16,6 +16,7 @@ Instructions for installing software needed to use GitHub and RStudio with OHI-S
 
 <a name="versioning"/>
 # Versioning
+We use a combination of GitHub and RStudio software because of these [Software Features](Software-Features).
 
 <a name="git"/>
 ## Git
