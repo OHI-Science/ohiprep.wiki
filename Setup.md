@@ -117,6 +117,7 @@ Mount shares on `neptune.nceas.ucsb.edu` from any online connection outside NCEA
    - [UCSBNetID](http://www.identity.ucsb.edu/customers/provisioning/) with [affiliate option](http://www.identity.ucsb.edu/customers/affiliates/)
    - [UCSB VPN client software](http://www.oit.ucsb.edu/network_services/VPN_service/get_connected.asp)
 
+Note from Melanie: On Windows 8, due to increased security, you need to install the OpenVPN GUI client and then configure it to run as administrator prior to running that "configuration" file.  Then restart everything.
 
 <a name="rdp"/>
 ## RDP to Vulcan Windows Server for ArcGIS, etc
