@@ -1,4 +1,4 @@
-Instructions for installing software needed to use GitHub and RStudio with OHI-Science repositories.
+Instructions for installing software needed to use versioning, files and servers associated with OHI.
 
 ##### Table of Contents
 * [Versioning](#versioning)
