@@ -27,11 +27,18 @@ git config --list
 
 ## GitHub
 
-Sign up for GitHub at http://github.com. After signing in, visit a GitHub repository, such as [ohicore](https://github.com/OHI-Science/ohicore] or [ohiprep](https://github.com/OHI-Science/ohiprep) and [fork](https://help.github.com/articles/fork-a-repo) your own copy.
+### Sign up
+
+Sign up for GitHub at http://github.com. 
+
+### Install
+
+[Download GitHub](https://help.github.com/articles/set-up-git) and install specific to your operating system.
+
+### Fork a Repository
+After signing in, visit a GitHub repository, such as [ohicore](https://github.com/OHI-Science/ohicore) or [ohiprep](https://github.com/OHI-Science/ohiprep) and [fork](https://help.github.com/articles/fork-a-repo) your own copy.
 
 ![fork github](https://raw.github.com/OHI-Science/ohiprep/master/wiki/img/github_forking.jpg)
-
-[Download GitHub](https://help.github.com/articles/set-up-git).
 
 ## RStudio
 
