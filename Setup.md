@@ -40,7 +40,7 @@ When running the Windows installer, all default options are fine except "Adjusti
 Per the [git documentation](http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup#Your-Identity): "This is important because every Git commit uses this information, and it’s immutably baked into the commits you pass around." Launch Terminal in Mac or go to command line in Windows (Start > Run > cmd) and substitute John Doe with your info:
 
 ```{bash}
-git config --global user.name "John Doe"
+git config --global user.name jdoe
 git config --global user.email johndoe@example.com
 git config --list
 ```
@@ -69,9 +69,6 @@ Sign up for GitHub at http://github.com.
 After signing in, visit a GitHub repository, such as [ohicore](https://github.com/OHI-Science/ohicore) or [ohiprep](https://github.com/OHI-Science/ohiprep) and [fork](https://help.github.com/articles/fork-a-repo) your own copy.
 
 ![fork github](https://raw.github.com/OHI-Science/ohiprep/master/wiki/img/github_forking.jpg)
-
-### Clone in Desktop
-Click on the bottom right to save this fork to your machine. Make a folder close to your home directory for your GitHub repositories (perhaps named 'GitHub-yourUserName').
 
 ## RStudio
 
