@@ -48,3 +48,29 @@ Provenance
 
 ## Document
   - See section 2013 documentation
+
+## KLo's notes
+
+Questions:
+* how to label input data files when gap-filling occurred at that stage?
+* How to combine this label if subsequent gap-filling operations occur? (e.g. Darren just had “raw”, “modeled”, “mixed”)
+
+Aspects of gap-filling:
+1. just counting number of steps (cumulative number of gap-filling steps)
+2. qualifying the type of step (use the acronyms)
+3. actual sources identified (perhaps later)
+
+run through some examples to test the procedure, and the acronyms for the 
+keep a loose text for stat uncertainty
+we can add a “whence” column that has a value  per region
+
+Country   | DatasetFIS_1 | DatasetFIS_2 | DatalayerFIS | DatalayerMAR_1 | ... | Score
+--------- | ------------:| ------------ | ------------ | -------------- | --- | -----
+Eritrea   |            0 |           TG |          SG1 |            SG2 |     | =0+1+1+2+…
+Neverland |            0 |           TG |          SG1 |            SG2 |     | =0+1+1+2+…
+          |              |              |              |                |     |					
+
+The table would have as many columns as the total sum of individual datasets, datalayers and scores we gapfill
+
+
+Can script the gapfilling functions to geneate an independent file, to get a list of operations in the “basic” whence column , then broken down in the details column
