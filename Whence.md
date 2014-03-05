@@ -7,10 +7,12 @@ The types of gapfilling we used:
   - what spatial level: neighbors, sovereign country, region, world
 *  disaggregate model (i.e. value split from sovereign country using some form of weighting, e.g. relative proportion of coastal population)
 *  modeled (trash as proportional to population density?)
+
 Level of gap-filling:
 *  data set
 *  data layer
 *  score
+
 Proposed process:
 *  generate a label for the data layer that describes type and level of gapfilling
 *  generate an additional label if the gapfilling occurs during further calculations -> this needs to be embedded in the toolbox
