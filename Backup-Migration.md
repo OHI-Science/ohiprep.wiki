@@ -13,25 +13,28 @@
 @weekly $HOME/db-backup-weekly.sh 2>/dev/null 1>/dev/null
 ```
 
-* **root**
+* **root** - BB commented weekly 2014-03-06
 ```{bash}
 # m h  dom mon dow   command
 0 3 * * * /usr/local/ohi/sbin/ohi-backup-nightly
-0 5 * * 1 /usr/local/ohi/sbin/ohi-backup-weekly
+#0 5 * * 1 /usr/local/ohi/sbin/ohi-backup-weekly
 ```
 
-* **ohi**
+* **ohi** - BB commented weekly 2014-03-06
 ```{bash}
 SHELL=/bin/bash
 @hourly  /usr/local/ohi/sbin/cron-hourly.sh >/dev/null 2>>/var/log/ohi/cron.err
 @daily   /usr/local/ohi/sbin/cron-daily.sh >/dev/null 2>>/var/log/ohi/cron.err
-@weekly  /usr/local/ohi/sbin/cron-weekly.sh >/dev/null 2>>/var/log/ohi/cron.err
+#@weekly  /usr/local/ohi/sbin/cron-weekly.sh >/dev/null 2>>/var/log/ohi/cron.err
 @monthly /usr/local/ohi/sbin/cron-monthly.sh >/dev/null 2>>/var/log/ohi/cron.err
 ```
 
 ## Scripts
 
-* /usr/local/ohi/sbin/ohi-backup-weekly
+### /usr/local/ohi
+/usr/local/ohi/sbin -> /var/data/ohi/usr/local/sbin
+
+#### ohi-backup-weekly
 ```{bash}
 #!/bin/bash
 
@@ -51,6 +54,32 @@ doit ${OHI_HOME}/ ${OHI_DISK_TMP}/home-backup/weekly
 
 # fast nightly data backup -- for quick access to 1-day old files
 doit ${OHI_DISK_LIB}/ ${OHI_DISK_TMP}/lib-backup/weekly
+```
+
+#### cron-weekly.sh
+```{bash}
+#!/bin/bash
+source $HOME/.profile # best way to force a login shell
+cd $OHI_RUNDIR && {
+  export PATH="$OHI_HOME/sbin:$PATH"
+
+  # log this job
+  #ohi-shell echo "Running $0"
+
+  # delete any unused files
+  pushd "$OHI_DISK_L1" && {
+    echo "Purging files not accessed in last 30 days"
+    find . -type f -atime "+30" -writable -print #-delete
+    popd
+  }
+
+  # mirror data from external sites (static only, run ohi-mirror one at a time)
+  #for t in static; do
+  #  ohi-shell mirrors $t | xargs -L 1 ohi-mirror >> $OHI_LOGDIR/mirror.log 2>&1
+  #done
+}
+
+exit 0
 ```
 
 ## Environment
@@ -94,4 +123,7 @@ OHI_PUBDIR=/var/lib/ohi/ftp/pub
 
 ```{bash}
 sudo rm -rf /var/cache/ohi/data-backup/weekly
+sudo -u ohi crontab -e
+sudo -u root crontab -e
+sudo -u ohi crontab -e
 ```
