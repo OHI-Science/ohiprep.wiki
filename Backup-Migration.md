@@ -31,7 +31,7 @@ SHELL=/bin/bash
 
 ## Scripts
 
-* `/usr/local/ohi/sbin/ohi-backup-weekly`
+* /usr/local/ohi/sbin/ohi-backup-weekly
 ```{bash}
 #!/bin/bash
 
@@ -53,7 +53,7 @@ doit ${OHI_HOME}/ ${OHI_DISK_TMP}/home-backup/weekly
 doit ${OHI_DISK_LIB}/ ${OHI_DISK_TMP}/lib-backup/weekly
 ```
 
-
+## Environment
 `env | grep -i OHI_`
 ```{bash}
 OHI_DISK_DATA=/var/data/ohi
