@@ -125,5 +125,4 @@ OHI_PUBDIR=/var/lib/ohi/ftp/pub
 sudo rm -rf /var/cache/ohi/data-backup/weekly
 sudo -u ohi crontab -e
 sudo -u root crontab -e
-sudo -u ohi crontab -e
 ```
