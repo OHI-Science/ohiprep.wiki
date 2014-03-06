@@ -1,10 +1,9 @@
 ## PostgreSQL
 
-* [pg_dumpall](http://www.postgresql.org/docs/9.1/static/app-pg-dumpall.html)
-* TODO: switch from zipped daily pg_dumps of individual databases to  of all databases to one file
-  - [pg_dumpall fancy](http://wiki.bacula.org/doku.php?id=application_specific_backups:postgresql#all_databases_in_a_single_file_pg_dumpall)
-  - [pg_dumpall simple](http://my.safaribooksonline.com/book/networking/network-management/9781849519847/1dot-network-backup-with-bacula-how-to/ch01s05_html)
-
+* 
+* TODO: switch from zipped daily pg_dumps of individual databases to  of all databases to one file using [pg_dumpall](http://www.postgresql.org/docs/9.1/static/app-pg-dumpall.html):
+  - [pg_dumpall fancy backup](http://wiki.bacula.org/doku.php?id=application_specific_backups:postgresql#all_databases_in_a_single_file_pg_dumpall)
+  - [pg_dumpall simple backup](http://my.safaribooksonline.com/book/networking/network-management/9781849519847/1dot-network-backup-with-bacula-how-to/ch01s05_html)
 
 ## Crontabs
 `sudo -u [LOGIN] crontab -l`
