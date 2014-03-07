@@ -78,6 +78,7 @@ Can script the gapfilling functions to geneate an independent file, to get a lis
 
 ## Categories
 from GapfillingCategories.xlsx sent by JLo Mar 5, 2014:
+
 code | name | category | description_SOM_v2013
 ---- | ---- | -------- | ---------------------
 TP | previous year | temporal | the value from the previous year is used to replace the current year’s value. This approach assumes no change in the past 2 years and was implemented in cases where the current year could have been missing due to a delay in reporting at the time the Index was calculated. This approach was only implemented for the natural products goal (i.e. for harvested tonnage of each product), and for the mariculture subgoal (i.e. for harvested tonnage of each species). 
