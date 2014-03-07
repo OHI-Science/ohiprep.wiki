@@ -1,3 +1,51 @@
+## Backup folders
+
+* **Original**
+The following directories are _**not**_ backed up:
+```
+/dev
+/lost+found
+/media
+/mnt
+/proc
+/run
+/sys
+/tmp
+/var/cache
+/var/data
+```
+
+* **Modified**
+The following directories are _**not**_ backed up:
+```
+/dev
+/lost+found
+/media
+/mnt
+/proc
+/run
+/sys
+/tmp
+/var/cache
+
+/var/data/db_export
+/var/data/db_mirror
+
+```
+
+
+ohi
+home-backup (rsync from /var/data/us
+data-backup
+var/data
+machine_backups/vulcan
+usr/local <- /usr/local/ohi (rsync to /var/cache/ohi/home-backup)
+ohi (rsync to /var/cache/ohi/data-backup)
+db_mirror (pg_dump)
+db_export (psql export to CSV files)
+
+
+
 ## PostgreSQL
 
 * TODO: switch from zipped daily pg_dumps of individual databases to  of all databases to one file using [pg_dumpall](http://www.postgresql.org/docs/9.1/static/app-pg-dumpall.html):
@@ -7,10 +55,11 @@
 ## Crontabs
 `sudo -u [LOGIN] crontab -l`
 
-* **postgres**
+* **postgres** BB 2014-03-06: swapped pg dump script, frequency and location
 ```{bash}
 # m h  dom mon dow   command
-@weekly $HOME/db-backup-weekly.sh 2>/dev/null 1>/dev/null
+#@weekly $HOME/db-backup-weekly.sh 2>/dev/null 1>/dev/null
+@daily pg_dumpall -U postgres > /var/data/ohi/db_dump/pg_dumpall.sql
 ```
 
 * **root** - BB commented weekly 2014-03-06
@@ -31,10 +80,9 @@ SHELL=/bin/bash
 
 ## Scripts
 
-### /usr/local/ohi
-/usr/local/ohi/sbin -> /var/data/ohi/usr/local/sbin
+### ohi-backup-weekly
+in /usr/local/ohi/sbin (/usr/local/ohi -> /var/data/ohi/usr/local)
 
-#### ohi-backup-weekly
 ```{bash}
 #!/bin/bash
 
@@ -56,7 +104,9 @@ doit ${OHI_HOME}/ ${OHI_DISK_TMP}/home-backup/weekly
 doit ${OHI_DISK_LIB}/ ${OHI_DISK_TMP}/lib-backup/weekly
 ```
 
-#### cron-weekly.sh
+### cron-weekly.sh
+in /usr/local/ohi/sbin (/usr/local/ohi -> /var/data/ohi/usr/local)
+
 ```{bash}
 #!/bin/bash
 source $HOME/.profile # best way to force a login shell
@@ -80,6 +130,36 @@ cd $OHI_RUNDIR && {
 }
 
 exit 0
+```
+
+### db-backup-weekly.sh
+in /var/lib/postgresql
+
+as user `postgres`:
+```{bash}
+HOME=/var/lib/postgresql
+/var/lib/postgresql/backups -> /var/data/postgres/backups
+```
+
+```{bash}
+set -x
+cd $HOME/backups
+dt=$(date +"%Y%m%d")
+
+for db in ohi_global2013 ohi_nature2012 ohi_brazil2012 ohi_cc2012 bbest hardy_dev; do
+    export PGDATABASE=$db
+    d=$PGDATABASE/$dt
+
+    test -d $d && rm -rf $d
+    mkdir -p $d
+    (cd $d
+     pg_dump --format=plain  --lock-wait-timeout=1000 $PGDATABASE > dump.sql
+     pg_dump --format=custom --lock-wait-timeout=1000 $PGDATABASE > dump.dat
+        )
+
+    tar cf - $d | 7z a -si $d.tar.7z
+    rm -rf $d
+done
 ```
 
 ## Environment
