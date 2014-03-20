@@ -32,8 +32,8 @@ We use a combination of GitHub and RStudio software because of these [Software F
 <a name="git_windows"/>
 ### Git on Windows
 
-When running the Windows installer, all default options are fine except "Adjusting your PATH environment", which you should select "_**Run Git and included Unix tools from the Windows Command Prompt**_" for RStudio's git tab to fully work.
-  ![](https://raw.github.com/OHI-Science/ohigit/master/wiki/img/git_install_windows_pathutils.png)
+When running the Windows installer, all default options are fine except "Adjusting your PATH environment", which you should select "_**Run Git from the Windows Command Prompt**_" for RStudio's Git tab to fully work.
+  ![git windows install option](https://raw.github.com/OHI-Science/ohigit/master/wiki/img/git_install_win_option.png)
 
 <a name="git_identity"/>
 ### Setup Git Identity
