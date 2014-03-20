@@ -14,6 +14,7 @@ See also the [ohiprep README](https://github.com/OHI-Science/ohiprep/blob/master
     + [Sign up for GitHub](#github_signup)
     + [Install GitHub](#github_install)
     + [Fork a Repository](#github_fork)
+  - [RStudio](#rstudio)
 * [UCSB Specific Access](#ucsb)
   -  [Neptune Linux File Server](#mount)
     + [VPN for offsite](#vpn) 
