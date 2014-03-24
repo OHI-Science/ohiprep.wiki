@@ -5,3 +5,5 @@
 * [GitHub Issues API](http://developer.github.com/v3/issues/)
 
   `curl -i -u bbest https://api.github.com/issues`
+
+* [github-issues-import](https://github.com/IQAndreas/github-issues-import) - this Python script allows you to import issues and pull requests from one repository to another
