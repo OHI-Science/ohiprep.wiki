@@ -1,5 +1,6 @@
-
 ## Issues
+* [ohicore on HuBoard](https://huboard.com/OHI-Science/ohicore#/milestones)
+
 * [Closing Issues Across Repositories](https://github.com/blog/1439-closing-issues-across-repositories)
 
   > Now you can include "fixes user/repo#45" in your commit message, and it will close the referenced issue, provided you have the permission to push to that repository.
@@ -10,4 +11,6 @@
 
 * [github-issues-import](https://github.com/IQAndreas/github-issues-import) - this Python script allows you to import issues and pull requests from one repository to another
 
-* [GitHub Issues](http://gissues.com)
+* [gissues - GitHub Issues](http://gissues.com)
+
+* [GitHub: Merging Repos, Migrating Issues]()
