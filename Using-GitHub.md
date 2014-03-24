@@ -1,5 +1,5 @@
 ## Issues
-* [ohicore on HuBoard](https://huboard.com/OHI-Science/ohicore#/milestones)
+* [**ohicore on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview
 
 * [Closing Issues Across Repositories](https://github.com/blog/1439-closing-issues-across-repositories)
 
@@ -13,4 +13,4 @@
 
 * [gissues - GitHub Issues](http://gissues.com)
 
-* [GitHub: Merging Repos, Migrating Issues]()
+* [GitHub: Merging Repos, Migrating Issues](http://www.skybluetrades.net/blog/posts/2013/09/21/github-merge-and-migrate.html)
