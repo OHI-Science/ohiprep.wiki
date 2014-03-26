@@ -1,7 +1,14 @@
 ## Issues
-* [**ohicore on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
+* [**ohicore milestones on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
   - [HuBoard customizations](https://github.com/rauhryan/huboard/wiki#guide-to-customizing-your-huboard)
   - [Kanban six core practices](http://en.wikipedia.org/wiki/Kanban_(development)#Six_core_practices)
+  - maintain ordering by editing `order` in top comment of issue:
+
+    ```
+    <!---
+    @huboard:{"order":0.01,"custom_state":""}
+    -->
+    ```
 
 * [Closing Issues Across Repositories](https://github.com/blog/1439-closing-issues-across-repositories)
 
