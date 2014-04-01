@@ -45,3 +45,6 @@
 
 ## Markdown
 * [Mastering Markdown · GitHub Guides](https://guides.github.com/overviews/mastering-markdown/)
+
+## Reproducible Science
+* [A review paper describing how git can be used to improve reproducibility in science](https://github.com/karthik/smb_git)
