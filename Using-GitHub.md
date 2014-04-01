@@ -26,3 +26,12 @@
 
 
 * tutorial: [Team Collaboration With GitHub](https://code.tutsplus.com/articles/team-collaboration-with-github--net-29876)
+
+## Styling
+* [Emoji cheat sheet for Campfire and GitHub](http://www.emoji-cheat-sheet.com/)
+* [Say Hello to Octicons](https://github.com/blog/1106-say-hello-to-octicons)
+  * [Icon Fonts are Awesome](http://css-tricks.com/examples/IconFont/)
+  * [Icons · Styleguide](https://github.com/styleguide/css/7.0)
+
+## Markdown
+* [Mastering Markdown · GitHub Guides](https://guides.github.com/overviews/mastering-markdown/)
