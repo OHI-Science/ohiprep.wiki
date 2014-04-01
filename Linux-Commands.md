@@ -1,11 +1,13 @@
-
 Here's a little help about this exploration process on neptune:
 
-1. Fire up terminal. You can run Putty on Windows (download, NCEAS help).
-Connect to neptune. If your Windows login is already frazier you don't need frazier@".
+1. Fire up terminal and log into neptune.
+
+    On Windows, you can run **Putty** ([download](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html), [NCEAS help](http://help.nceas.ucsb.edu/connecting_to_linux_using_ssh)).
 
     ```{bash}
-    ssh frazier@neptune.nceas.ucsb.edu
+    ssh user@neptune.nceas.ucsb.edu
+    # OR, if you're already logged into machine as user:
+    ssh neptune.nceas.ucsb.edu
     ```
 
 2. Inspect with linux commands. 
