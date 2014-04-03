@@ -16,7 +16,7 @@
 
   including `@user` in issue comments notifies that person and subscribes to future updates.
 
-* Trying to enable creaetion of issues via email alone:
+* Trying to enable creation of issues via email alone:
 
   * [Connect GitHub to Email via IFTTT](https://ifttt.com/connect/github/email) doesn't seem to work based on [my recipe](https://ifttt.com/myrecipes/personal/9014552): _Send trigger@ifttt.com an email tagged #ohicoreIssue from bbest@nceas.ucsb.edu_.
 
