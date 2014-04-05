@@ -14,7 +14,7 @@ where:
 
 See:
 * [**Resolving a merge conflict from the command line** · GitHub Help](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line):
-* https://github.com/OHI-Science/ohiprep/pull/15
+* [issue #39](https://github.com/ohi-science/ohicore#39)
 
 ```bash
 # on BB's Mac, go to temporary folder
