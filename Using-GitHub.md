@@ -12,7 +12,9 @@ where:
 
 ## Resolving Conflicts
 
-See https://github.com/OHI-Science/ohiprep/pull/15. Based on [Resolving a merge conflict from the command line · GitHub Help](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line):
+See:
+* [**Resolving a merge conflict from the command line** · GitHub Help](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line):
+* https://github.com/OHI-Science/ohiprep/pull/15
 
 ```bash
 # on BB's Mac, go to temporary folder
