@@ -10,6 +10,36 @@ where:
 * `[repo]` is a repository in the orgranization (eg ohicore, ohiprep, etc.)
 * `[user]` is your github username
 
+## Resolving Conflicts
+
+See https://github.com/OHI-Science/ohiprep/pull/15. Based on [Resolving a merge conflict from the command line · GitHub Help](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line):
+
+```bash
+# on BB's Mac, go to temporary folder
+cd ~/GitHub_Mac/tmp
+
+# clone repo for which I have admin
+git clone https://github.com/ohi-science/ohiprep.git
+cd ohiprep
+
+# checkout a new branch and pull other repo onto it
+git checkout -b Melsteroni-master master
+git pull https://github.com/Melsteroni/ohiprep.git master
+# CONFLICT (modify/delete): Global/NCEAS-Regions_v2014/ingest_checks.R 
+#   deleted in e593aa10b875e6ac42740040aface8c9e974c762 and modified in HEAD. 
+#   Version HEAD of Global/NCEAS-Regions_v2014/ingest_checks.R left in tree.
+# Automatic merge failed; fix conflicts and then commit the result.
+
+# make changes (for deleted files, simply `git add` to keep)
+git add Global/NCEAS-Regions_v2014/ingest_checks.R
+
+# commit, checkout master, merge updated branch, and push to remote
+git commit
+git checkout master
+git merge Melsteroni-master
+git push
+```
+
 ## Issues
 * [**ohicore milestones on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
   - [HuBoard customizations](https://github.com/rauhryan/huboard/wiki#guide-to-customizing-your-huboard)
