@@ -10,6 +10,10 @@ where:
 * `[repo]` is a repository in the orgranization (eg ohicore, ohiprep, etc.)
 * `[user]` is your github username
 
+### Other workflows
+
+* [github-flow](http://scottchacon.com/2011/08/31/github-flow.html)
+* [git-flow](http://nvie.com/posts/a-successful-git-branching-model/)
 ## Resolving Conflicts
 
 See:
