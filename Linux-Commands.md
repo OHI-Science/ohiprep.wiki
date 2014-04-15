@@ -16,7 +16,7 @@ Here's a little help about this exploration process on neptune:
     # change directory
     cd /var/data/ohi/model/GL-NCEAS-Pressures_v2013a
 
-    # list all in long format (and show symbolic links)
+    # list all files in long format (and show symbolic links)
     ls -la
     
     # get regular expression (grep) for files in current directory
