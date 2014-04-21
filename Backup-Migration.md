@@ -53,7 +53,13 @@ db_export (psql export to CSV files)
   - [pg_dumpall simple backup](http://my.safaribooksonline.com/book/networking/network-management/9781849519847/1dot-network-backup-with-bacula-how-to/ch01s05_html)
 
 ## Crontabs
-`sudo -u [LOGIN] crontab -l`
+```bash
+# list crontab  of [user]
+sudo -u [user] crontab -l
+
+# edit crontab  of [user]
+sudo -u [user] crontab -e
+```
 
 * **postgres** BB 2014-03-06: swapped pg dump script, frequency and location
 ```{bash}
