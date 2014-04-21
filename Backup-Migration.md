@@ -68,10 +68,10 @@ sudo -u [user] crontab -e
 @daily pg_dumpall -U postgres > /var/data/ohi/db_dump/pg_dumpall.sql
 ```
 
-* **root** - BB commented weekly 2014-03-06
+* **root** - BB commented weekly 2014-03-06, BB commented daily 2014-04-21
 ```{bash}
 # m h  dom mon dow   command
-0 3 * * * /usr/local/ohi/sbin/ohi-backup-nightly
+#0 3 * * * /usr/local/ohi/sbin/ohi-backup-nightly
 #0 5 * * 1 /usr/local/ohi/sbin/ohi-backup-weekly
 ```
 
@@ -79,7 +79,7 @@ sudo -u [user] crontab -e
 ```{bash}
 SHELL=/bin/bash
 @hourly  /usr/local/ohi/sbin/cron-hourly.sh >/dev/null 2>>/var/log/ohi/cron.err
-@daily   /usr/local/ohi/sbin/cron-daily.sh >/dev/null 2>>/var/log/ohi/cron.err
+@daily   /usr/local/ohi/sbin/cron-daily.sh >/dev/null 2>>/var/log/ohi/cron.err # commented out ohi-backup of pgdb's
 #@weekly  /usr/local/ohi/sbin/cron-weekly.sh >/dev/null 2>>/var/log/ohi/cron.err
 @monthly /usr/local/ohi/sbin/cron-monthly.sh >/dev/null 2>>/var/log/ohi/cron.err
 ```
