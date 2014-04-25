@@ -1,4 +1,3 @@
-
 ## Motivation
 Previously all **"layers"** used in the OHI toolbox had the following maximum set of fields (as determined by the `layers.csv` fed into [**CheckLayers()**](https://github.com/OHI-Science/ohicore/blob/6430abb6bb62097d950c6aa0d59269b363405a5f/R/CheckLayers.R#L15-L21):
 * `id` spatial identifier:
@@ -50,4 +49,25 @@ There are several approaches to **layerizing** this data one may take.
 
 ## Entrez Data Packages
 
+* simple [tabular data packages](http://data.okfn.org/doc/tabular-data-package) format:
+  - `data.csv` csv format
+  - `datapackage.json` metadata like name of package and data types of fields
+
+    ```
+{
+  # required
+  "name": "name of field/column (should correspond to field name in data)",
+  ...
+  # strongly recommended
+  "type": "A string specifying the data type for data in this field",
+  ...
+  # optional
+  "title": "A nicer human readable label or title for the field",
+  "format": "A string specifying format of data (e.g. date format)",
+  "description": "A description for the field",
+  ...
+}
+```
+
+* [Online Data Package viewer](http://data.okfn.org/tools/view) ([eg](http://data.okfn.org/tools/view?url=http%3A%2F%2Fdata.okfn.org%2Fdata%2Fs-and-p-500))
 http://data.okfn.org/
