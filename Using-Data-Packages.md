@@ -117,3 +117,4 @@ The [JSON Table Schema](http://dataprotocols.org/json-table-schema) importantly 
   - [read_json_table()](https://github.com/QBRC/RODProt/blob/master/R/read-json-table.R)
   - [write_json_table()](https://github.com/QBRC/RODProt/blob/master/R/write-json-table.R)
 * [load_sqlite.py](https://github.com/okfn/dptools/blob/master/bin/load-sqlite.py)
+* [table diff](http://share.find.coop/doc/spec_hilite.html)
