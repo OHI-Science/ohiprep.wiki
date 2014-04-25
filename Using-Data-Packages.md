@@ -110,3 +110,4 @@ For example, here's the `datapackage.json` for **World GDP**: [in github](https:
   - [read_data_package()](https://github.com/QBRC/RODProt/blob/master/R/read-data-package.R)
   - [read_json_table()](https://github.com/QBRC/RODProt/blob/master/R/read-json-table.R)
   - [write_json_table()](https://github.com/QBRC/RODProt/blob/master/R/write-json-table.R)
+* [load_sqlite.py](https://github.com/okfn/dptools/blob/master/bin/load-sqlite.py)
