@@ -53,19 +53,54 @@ There are several approaches to **layerizing** this data one may take.
   - `data.csv` csv format
   - `datapackage.json` metadata like name of package and data types of fields
 
-    ```
+For example, here's the `datapackage.json` for **World GDP**: [in github](https://github.com/datasets/gdp), [in data viewer](http://data.okfn.org/tools/view?url=https%3A%2F%2Fgithub.com%2Fdatasets%2Fgdp):
+```
 {
-  # required
-  "name": "name of field/column (should correspond to field name in data)",
-  ...
-  # strongly recommended
-  "type": "A string specifying the data type for data in this field",
-  ...
-  # optional
-  "title": "A nicer human readable label or title for the field",
-  "format": "A string specifying format of data (e.g. date format)",
-  "description": "A description for the field",
-  ...
+  "name": "gdp",
+  "title": "Country, Regional and World GDP (Gross Domestic Product)",
+  "description": "Country, regional and world GDP in current US Dollars ($). Regional means collections of countries e.g. Europe & Central Asia. Data is sourced from the World Bank and turned into a standard normalized CSV.",
+  "licenses": [
+    {
+      "id": "odc-pddl",
+      "url": "http://opendatacommons.org/licenses/pddl/"
+    }
+  ],
+  "keywords": [ "GDP", "World", "Gross Domestic Product", "Time series" ],
+  "version": "2011",
+  "last_updated": "2011-09-21",
+  "image": "http://assets.okfn.org/p/opendatahandbook/img/data-wrench.png",
+  "sources": [{
+    "name": "World Bank and OECD",
+    "web": "http://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+  }],
+  "resources": [
+    {
+      "path": "data/gdp.csv",
+      "schema": {
+        "fields": [
+          {
+            "id": "Country Name",
+            "type": "string"
+          },
+          {
+            "id": "Country Code",
+            "type": "string",
+            "foreignkey": "iso-3-geo-codes/id"
+          },
+          {
+            "id": "Year",
+            "type": "date",
+            "format": "yyyy"
+          },
+          {
+            "id": "Value",
+            "description": "GDP in current USD", 
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
 }
 ```
 
