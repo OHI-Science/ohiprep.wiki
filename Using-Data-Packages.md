@@ -104,5 +104,9 @@ For example, here's the `datapackage.json` for **World GDP**: [in github](https:
 }
 ```
 
+## Tools
 * [Online Data Package viewer](http://data.okfn.org/tools/view) ([eg](http://data.okfn.org/tools/view?url=http%3A%2F%2Fdata.okfn.org%2Fdata%2Fs-and-p-500))
-http://data.okfn.org/
+* [R Open Data Protocols (**RODProt**)](https://github.com/QBRC/RODProt)
+  - [read_data_package()](https://github.com/QBRC/RODProt/blob/master/R/read-data-package.R)
+  - [read_json_table()](https://github.com/QBRC/RODProt/blob/master/R/read-json-table.R)
+  - [write_json_table()](https://github.com/QBRC/RODProt/blob/master/R/write-json-table.R)
