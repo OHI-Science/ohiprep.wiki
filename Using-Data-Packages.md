@@ -103,6 +103,14 @@ For example, here's the `datapackage.json` for **World GDP**: [in github](https:
   ]
 }
 ```
+### Primary and Foreign Keys
+
+The JSON Table Schema importantly incluedes:
+
+* `primaryKey` to uniquely identify rows and able to use multiple fields
+* `foreignKeys` to identify referencing data
+
+http://dataprotocols.org/json-table-schema/#primary-key
 
 ## Tools
 * [Online Data Package viewer](http://data.okfn.org/tools/view) ([eg](http://data.okfn.org/tools/view?url=http%3A%2F%2Fdata.okfn.org%2Fdata%2Fs-and-p-500))
