@@ -92,7 +92,7 @@ fatal: could not read Username for 'https://github.com': Device not configured
 ```
 
 <a name="neptune_rstudio"/>
-### RStudio via Web Browser
+### RStudio via web browser
 
 Another great, fast option is to use RStudio directly on Neptune. You just need to login here:
 
