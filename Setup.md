@@ -96,9 +96,7 @@ fatal: could not read Username for 'https://github.com': Device not configured
 
 Another great, fast option is to use RStudio directly on Neptune. You just need to login here:
 
-```
-http://neptune.nceas.ucsb.edu/rstudio
-```
+  http://neptune.nceas.ucsb.edu/rstudio
 
 It's as fully featured as the desktop version, and your session persists even when disconnected. You can clone a Github repository like ohiprep to your home folder (see above), and use the Upload function to transfer files whether into ohiprep (code / csvs) or /var/data/ohi/git-annex (larger / binary).
 
