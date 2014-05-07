@@ -13,12 +13,13 @@ See also the [ohiprep README](https://github.com/OHI-Science/ohiprep/blob/master
   -  [GitHub](#github)
     + [Sign up for GitHub](#github_signup)
     + [Install GitHub](#github_install)
-    + [Fork a Repository](#github_fork)
+    + [Fork a repository](#github_fork)
   - [RStudio](#rstudio)
-* [UCSB Specific Access](#ucsb)
-  -  [Neptune Linux File Server](#mount)
+    + [RStudio via web browser](#neptune_rstudio)
+* [UCSB specific access](#ucsb)
+  -  [Neptune Linux file server](#mount)
     + [VPN for offsite](#vpn) 
-  - [RDP to Vulcan Windows Server for ArcGIS, etc](#rdp)
+  - [RDP to Vulcan Windows server for ArcGIS, etc](#rdp)
 
 <a name="versioning"/>
 # Versioning
@@ -89,6 +90,21 @@ If upon executing a Push, you see an error like this (particularly on Mac), then
 error: unable to read askpass response from 'rpostback-askpass'
 fatal: could not read Username for 'https://github.com': Device not configured
 ```
+
+<a name="neptune_rstudio"/>
+### RStudio via Web Browser
+
+Another great, fast option is to use RStudio directly on Neptune. You just need to login here:
+
+```
+http://neptune.nceas.ucsb.edu/rstudio
+```
+
+It's as fully featured as the desktop version, and your session persists even when disconnected. You can clone a Github repository like ohiprep to your home folder (see above), and use the Upload function to transfer files whether into ohiprep (code / csvs) or /var/data/ohi/git-annex (larger / binary).
+
+![neptune/rstudio](https://raw.githubusercontent.com/OHI-Science/ohiprep/master/wiki/img/neptune_rstudio.png)
+
+
 
 <a name="ucsb"/>
 # UCSB Specific Access
