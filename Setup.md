@@ -84,7 +84,7 @@ Once you're done, you should then see an extra **Git** pane in RStudio like:
 
 You can then **Commit** changes to your local repository. Don't forget to also **Push** these commits to the remote repository (ie GitHub).
 
-If upon executing a Push, you see an error like this (particularly on Mac), then you need to [setup your Git identity](#git_identity):
+If upon executing a Push, you see an error like this (particularly on Mac), then you need to [setup your Git identity](#setup-git-identity):
 
 ```
 error: unable to read askpass response from 'rpostback-askpass'
