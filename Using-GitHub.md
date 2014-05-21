@@ -19,34 +19,85 @@ where:
 
 See:
 * [**Resolving a merge conflict from the command line** · GitHub Help](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line):
-* [issue #39](https://github.com/ohi-science/ohicore#39)
+
+
+In this example, pull request [ohi-science/ohicore#94](https://github.com/OHI-Science/ohicore/pull/94) for bbest/ohicore to update ohi-science/ohicore returns the message:
+
+> **We can’t automatically merge this pull request.**
+> Use the command line to resolve conflicts before continuing.
+> 
+> **Checkout via command line**
+> 
+> If you cannot merge a pull request automatically here, you have the option of checking it out via command line to resolve conflicts and perform a manual merge.
+> 
+> HTTP: https://github.com/bbest/ohicore.git
+> 
+> **Step 1**: From your project repository, check out a new branch and test the changes.
+> ```
+> git checkout -b bbest-master master
+> git pull https://github.com/bbest/ohicore.git master
+> ```
+> **Step 2**: Merge the changes and update on GitHub.
+> ```
+> git checkout master
+> git merge --no-ff bbest-master
+> git push origin master
+> ```
+
+Here are the extra steps to resolve this conflict. First, you need a local copy of ohi-science/ohicore in a temporary directory.
 
 ```bash
-# on BB's Mac, go to temporary folder
-cd ~/GitHub_Mac/tmp
-
-# clone repo for which I have admin
-git clone https://github.com/ohi-science/ohiprep.git
-cd ohiprep
-
-# checkout a new branch and pull other repo onto it
-git checkout -b Melsteroni-master master
-git pull https://github.com/Melsteroni/ohiprep.git master
-# CONFLICT (modify/delete): Global/NCEAS-Regions_v2014/ingest_checks.R 
-#   deleted in e593aa10b875e6ac42740040aface8c9e974c762 and modified in HEAD. 
-#   Version HEAD of Global/NCEAS-Regions_v2014/ingest_checks.R left in tree.
-# Automatic merge failed; fix conflicts and then commit the result.
-
-# make changes (for deleted files, simply `git add` to keep)
-git add Global/NCEAS-Regions_v2014/ingest_checks.R
-
-# commit, checkout master, merge updated branch, and push to remote
-git commit
-git checkout master
-git merge Melsteroni-master
-git push
+cd /Users/bbest/Github_Mac
+mkdir tmp; cd tmp
+git clone https://github.com/ohi-science/ohicore.git
+cd ohicore
 ```
 
+Then checkout a new branch bbest-master based on master, and overwrite with the bbest repo.
+
+```bash
+git checkout -b bbest-master master
+git pull https://github.com/bbest/ohicore.git master
+```
+
+The Auto-merging will then detect CONFLICTs. In this case:
+
+> `CONFLICT (content): Merge conflict in inst/extdata/tmp/layers_navigation_2012a_2013a.csv`
+
+Look at the various versions of the file
+
+```bash
+# local
+open inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+
+# ohi-science web
+open https://github.com/ohi-science/ohicore/blob/master/inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+
+# bbest web
+open https://github.com/bbest/ohicore/blob/master/inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+```
+
+Let's overwrite with the raw online version of the file from the bbest repo.
+
+```bash
+curl -L -o inst/extdata/tmp/layers_navigation_2012a_2013a.csv "https://raw.github.com/bbest/ohicore/master/inst/extdata/tmp/layers_navigation_2012a_2013a.csv"
+```
+
+Once the conflicts are resolved, mark the resolved file(s) with `git add` and then commit with a message.
+
+```bash
+git add inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+git commit -m "resolved conflict with inst/extdata/tmp/layers_navigation_2012a_2013a.csv by overwriting with bbest version"
+git status
+```
+
+Finally, merge the branches and push back to github.
+
+```bash
+git checkout master
+git merge --no-ff bbest-master
+git push origin master
+```
 ## Issues
 * [**ohicore milestones on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
   - [HuBoard customizations](https://github.com/rauhryan/huboard/wiki#guide-to-customizing-your-huboard)
