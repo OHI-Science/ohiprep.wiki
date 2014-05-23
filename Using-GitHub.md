@@ -135,6 +135,9 @@ Then you'll want to comment out the https and use the alternative ssh address th
 
 Note that in the above example you'll want to switch to out: `bbest`=`[user]` and `ohicore`=`[repo]`.
 
+PS Another quick way to get the ssh URL that starts with `git` is to visit your repository online, click for the SSH clone URL like so:
+ 
+![bbest_ohiprep](https://cloud.githubusercontent.com/assets/2837257/3069811/5d8e6f72-e2a1-11e3-9f1c-cf4ac28344c4.png)
 
 ## Issues
 * [**ohicore milestones on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
