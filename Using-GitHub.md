@@ -98,6 +98,44 @@ git checkout master
 git merge --no-ff bbest-master
 git push origin master
 ```
+
+## Fixing RStudio Push Error
+
+If you're using the latest version of RStudio (eg version 0.98.501) on Mac or Linux, you're probably getting this error when pushing commits within RStudio to github:
+
+```
+error: unable to read askpass response from 'rpostback-askpass'
+fatal: could not read Username for 'https://github.com': Device not configured
+```
+
+In the GUI, this looks like this:
+
+![image](https://cloud.githubusercontent.com/assets/2837257/3069396/308befc8-e29b-11e3-9730-d2fe6609fc8d.png)
+
+There's a problem with the latest https authentication using RStudio. This is not actually a problem with git or storing your username password, since the following works from Terminal:
+
+```bash
+cd ~/[github_dir]/[repo]
+git push
+```
+
+So the solution to get RStudio to play nicely again is to switch the repository URL from https to ssh by editing the repository's config. Since it's in a hidden folder (prefixed with `.`) and you may want to edit from terminal after `ssh user@neptune.nceas.ucsb.edu`, I recommend editing the file like so:
+
+```bash
+pico ~/[github_dir]/[repo]/.git/config
+```
+
+Then you'll want to comment out the https and use the alternative ssh address that begins with git to look like:
+
+```
+[remote "origin"]
+        #url = https://github.com/bbest/ohiprep.git
+        url = git@github.com:bbest/ohiprep.git
+```
+
+Note that in the above example you'll want to switch to out: `bbest`=`[user]` and `ohicore`=`[repo]`.
+
+
 ## Issues
 * [**ohicore milestones on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
   - [HuBoard customizations](https://github.com/rauhryan/huboard/wiki#guide-to-customizing-your-huboard)
