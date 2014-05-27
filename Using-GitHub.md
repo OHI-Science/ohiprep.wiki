@@ -133,7 +133,7 @@ Then you'll want to comment out the https and use the alternative ssh address th
         url = git@github.com:bbest/ohiprep.git
 ```
 
-Note that in the above example you'll want to switch to out: `bbest`=`[user]` and `ohicore`=`[repo]`.
+Note that in the above example you'll want to switch to out: `bbest`=`[user]` and `ohiprep`=`[repo]`.
 
 PS Another quick way to get the ssh URL that starts with `git` is to visit your repository online, click for the SSH clone URL like so:
  
