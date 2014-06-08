@@ -99,9 +99,9 @@ git merge --no-ff bbest-master
 git push origin master
 ```
 
-## Fixing RStudio Push Error
+## Fixing RStudio Push/Pull Errors
 
-### error: unable to read askpas
+### on Push, error: unable to read askpass response from 'rpostback-askpass'
 
 If you're using the latest version of RStudio (eg version 0.98.501) on Mac or Linux, you're probably getting this error when pushing commits within RStudio to github:
 
@@ -141,7 +141,7 @@ PS Another quick way to get the ssh URL that starts with `git` is to visit your 
  
 ![bbest_ohiprep](https://cloud.githubusercontent.com/assets/2837257/3069811/5d8e6f72-e2a1-11e3-9f1c-cf4ac28344c4.png)
 
-### Permission denied (publickey)
+### on Pull, error: Permission denied (publickey)
 
 Even after setting the url to the git@github.com SSH address mentioned above, you might also get this RStudio error message when Pulling:
 
