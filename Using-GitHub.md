@@ -101,6 +101,8 @@ git push origin master
 
 ## Fixing RStudio Push Error
 
+### error: unable to read askpas
+
 If you're using the latest version of RStudio (eg version 0.98.501) on Mac or Linux, you're probably getting this error when pushing commits within RStudio to github:
 
 ```
@@ -138,6 +140,20 @@ Note that in the above example you'll want to switch to out: `bbest`=`[user]` an
 PS Another quick way to get the ssh URL that starts with `git` is to visit your repository online, click for the SSH clone URL like so:
  
 ![bbest_ohiprep](https://cloud.githubusercontent.com/assets/2837257/3069811/5d8e6f72-e2a1-11e3-9f1c-cf4ac28344c4.png)
+
+### Permission denied (publickey)
+
+Even after setting the url to the git@github.com SSH address mentioned above, you might also get this RStudio error message when Pulling:
+
+```
+Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+
+Using the Github application (see [download](https://help.github.com/articles/set-up-git) for your OS), and running Sync Branch got me past this error on a Mac.
 
 ## Issues
 * [**ohicore milestones on HuBoard**](https://huboard.com/OHI-Science/ohicore#/milestones) - excellent overview 
