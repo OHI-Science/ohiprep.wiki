@@ -47,47 +47,56 @@ In this example, pull request [ohi-science/ohicore#94](https://github.com/OHI-Sc
 Here are the extra steps to resolve this conflict. First, you need a local copy of ohi-science/ohicore in a temporary directory.
 
 ```bash
-cd /Users/bbest/Github_Mac
+cd ~/github
 mkdir tmp; cd tmp
-git clone https://github.com/ohi-science/ohicore.git
-cd ohicore
+git clone https://github.com/ohi-science/ohiprep.git
+cd ohiprep
 ```
 
 Then checkout a new branch bbest-master based on master, and overwrite with the bbest repo.
 
 ```bash
 git checkout -b bbest-master master
-git pull https://github.com/bbest/ohicore.git master
+git pull https://github.com/bbest/ohiprep.git master
 ```
 
 The Auto-merging will then detect CONFLICTs. In this case:
 
-> `CONFLICT (content): Merge conflict in inst/extdata/tmp/layers_navigation_2012a_2013a.csv`
+> `CONFLICT (content): Merge conflict in Global/WorldBank-Statistics_v2012/data_prep.R`
 
-Look at the various versions of the file
+Try using the [DiffMerge](https://sourcegear.com/diffmerge) (see [integration with git](https://sourcegear.com/diffmerge/webhelp/sec__git.html))
+```bash
+git mergetool
+```
+
+This should launch an application to choose which blocks of text, left (ohi-science) or right (bbest), to apply using the toolbar buttons. Select blocks and click Save.
+
+![git_mergetool_screen.png](https://raw.githubusercontent.com/bbest/ohiprep/master/wiki/img/git_mergetool_screen.png)
+
+To look at the various versions of the file separately:
 
 ```bash
 # local
-open inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+open Global/WorldBank-Statistics_v2012/data_prep.R
 
 # ohi-science web
-open https://github.com/ohi-science/ohicore/blob/master/inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+open https://github.com/ohi-science/ohicore/blob/master/Global/WorldBank-Statistics_v2012/data_prep.R
 
 # bbest web
-open https://github.com/bbest/ohicore/blob/master/inst/extdata/tmp/layers_navigation_2012a_2013a.csv
+open https://github.com/bbest/ohicore/blob/master/Global/WorldBank-Statistics_v2012/data_prep.R
 ```
 
 Let's overwrite with the raw online version of the file from the bbest repo.
 
 ```bash
-curl -L -o inst/extdata/tmp/layers_navigation_2012a_2013a.csv "https://raw.github.com/bbest/ohicore/master/inst/extdata/tmp/layers_navigation_2012a_2013a.csv"
+curl -L -o Global/WorldBank-Statistics_v2012/data_prep.R "https://raw.github.com/bbest/ohiprep/master/Global/WorldBank-Statistics_v2012/data_prep.R"
 ```
 
 Once the conflicts are resolved, mark the resolved file(s) with `git add` and then commit with a message.
 
 ```bash
-git add inst/extdata/tmp/layers_navigation_2012a_2013a.csv
-git commit -m "resolved conflict with inst/extdata/tmp/layers_navigation_2012a_2013a.csv by overwriting with bbest version"
+git add Global/WorldBank-Statistics_v2012/data_prep.R
+git commit -m "resolved conflict with Global/WorldBank-Statistics_v2012/data_prep.R by overwriting with bbest version"
 git status
 ```
 
@@ -95,9 +104,17 @@ Finally, merge the branches and push back to github.
 
 ```bash
 git checkout master
-git merge --no-ff bbest-master
+git merge --no-ff bbest-master -m "merging to resolve conflict Global/WorldBank-Statistics_v2012/data_prep.R"
 git push origin master
 ```
+
+Now you can delete this temporary branch
+
+```bash
+cd ~/github
+rm -rf tmp
+```
+
 
 ## Fixing RStudio Push/Pull Errors
 
