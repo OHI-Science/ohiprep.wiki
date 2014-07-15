@@ -118,6 +118,19 @@ rm -rf tmp
 
 ## Fixing RStudio Push/Pull Errors
 
+### on Push, "remote: error: GH001: Large files detected"
+
+```
+remote: warning: File Global/NCEAS-Fisheries_v2014/raw/DataCheck/CatchStatusCMSYFinal.csv is 92.09 MB; this is larger than GitHub's recommended maximum file size of 50 MB        
+remote: error: GH001: Large files detected.        
+remote: error: Trace: 5f775f8044e2e8ddb0f0251540662c6e        
+remote: error: See http://git.io/iEPt8g for more information.        
+remote: error: File Global/NCEAS-Fisheries_v2014/raw/Extension_redo_withFlag.csv is 120.00 MB; this exceeds GitHub's file size limit of 100 MB        
+To https://github.com/katlongo/ohiprep
+ ! [remote rejected] master -> master (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/katlongo/ohiprep'
+```
+
 ### on Push, error: unable to read askpass response from 'rpostback-askpass'
 
 If you're using the latest version of RStudio (eg version 0.98.501) on Mac or Linux, you're probably getting this error when pushing commits within RStudio to github:
