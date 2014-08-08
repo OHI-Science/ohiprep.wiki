@@ -144,7 +144,9 @@ In the GUI, this looks like this:
 
 ![image](https://cloud.githubusercontent.com/assets/2837257/3069396/308befc8-e29b-11e3-9730-d2fe6609fc8d.png)
 
-There's a problem with the latest https authentication using RStudio. This is not actually a problem with git or storing your username password, since the following works from Terminal:
+There's a problem with the latest https authentication using RStudio. The easiest way around this for now is to sync with the online repository using the GitHub application [Mac](https://mac.github.com/) or [Windows](https://windows.github.com/). You can work in RStudio but use the GitHub app to push/pull until the RStudio bug is fixed. See below for fix you can try in Terminal if you'd like to use RStudio to sync, but this does not always solve the problem.
+
+This error in RStudio is not actually a problem with git or storing your username password, since the following works from Terminal:
 
 ```bash
 cd ~/[github_dir]/[repo]
