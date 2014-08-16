@@ -185,6 +185,8 @@ Please make sure you have the correct access rights
 and the repository exists.
 ```
 
+You need to add SSH keys to [Generate an SSH Key](https://help.github.com/articles/generating-ssh-keys) on your local machine and associate it with your online Github settings.
+
 Using the Github application (see [download](https://help.github.com/articles/set-up-git) for your OS), and running Sync Branch got me past this error on a Mac.
 
 ## Issues
