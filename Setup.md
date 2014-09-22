@@ -8,6 +8,7 @@ See also the [ohiprep README](https://github.com/OHI-Science/ohiprep/blob/master
 ##### Table of Contents
 * [Versioning](#versioning)
   - [Git](#git)
+    + [Git on Mac](#git_mac)
     + [Git on Windows](#git_windows)
     + [Setup Git Identity](#git_identity)
   -  [GitHub](#github)
@@ -29,6 +30,25 @@ We use a combination of GitHub and RStudio software because of these [Software F
 ## Git
 
 * [**Install Git**](http://git-scm.com/downloads)
+
+<a name="git_mac"/>
+### Git on Mac
+
+Apple's [Xcode](https://developer.apple.com/xcode/) has a command line tools option during install which can override the preferred Git command line tools. To ensure you are using the latest preferred version:
+
+- **RStudio**
+  
+  Update Preferences > Git/SVN > Git executable to `/usr/local/git/bin/git`
+  
+  ![](https://raw.githubusercontent.com/OHI-Science/ohiprep/master/wiki/img/rstudio_prefs_git.png)
+
+- **Terminal**
+  
+  Add the following line to your bash profile by running `pico ~/.bash_profile`:
+
+  ```
+  export PATH=/usr/local/git/bin:$PATH
+  ```
 
 <a name="git_windows"/>
 ### Git on Windows
