@@ -34,27 +34,12 @@ We use a combination of GitHub and RStudio software because of these [Software F
 <a name="git_mac"/>
 ### Git on Mac
 
-Apple's [Xcode](https://developer.apple.com/xcode/) has a command line tools option during install which can override the preferred Git command line tools. To ensure you are using the latest preferred version:
-
-- **RStudio**
-  
-  Update Preferences > Git/SVN > Git executable to `/usr/local/git/bin/git`
-  
-  ![](https://raw.githubusercontent.com/OHI-Science/ohiprep/master/wiki/img/rstudio_prefs_git.png)
-
-- **Terminal**
-  
-  Add the following line to your bash profile by running `pico ~/.bash_profile`:
-
-  ```
-  export PATH=/usr/local/git/bin:$PATH
-  ```
+[*git* on Mac](https://github.com/OHI-Science/ohimanual/blob/master/tutorials/git_mac.md)
 
 <a name="git_windows"/>
 ### Git on Windows
 
-When running the Windows installer, all default options are fine except "Adjusting your PATH environment", which you should select "_**Run Git from the Windows Command Prompt**_" for RStudio's Git tab to fully work.
-  ![git windows install option](https://raw.github.com/OHI-Science/ohigit/master/wiki/img/git_install_win_option.png)
+[*git* on Windows](https://github.com/OHI-Science/ohimanual/blob/master/tutorials/git_mac.md)
 
 <a name="git_identity"/>
 ### Setup Git Identity
