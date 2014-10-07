@@ -58,6 +58,65 @@ You can check settings with the following:
 git config --list
 ```
 
+It is also possible to set permissions for a specific repo instead of 'globally':
+
+# change to your home directory, then make a directory to store github repositories, aka repos
+```
+cd ~
+mkdir github
+cd github
+```
+
+clone a repo here; for example ohi-israel
+```
+git clone https://github.com/OHI-Science/ohi-israel.git
+cd ohi-israel
+```
+
+Now set user info for only this repo
+```
+git config user.name "John Doe"
+git config user.email "jdoe@example.com"
+```
+
+Windows only: allow saving of passwords for repo
+```
+git config credential.helper wincred
+```
+
+Now let's try a minimal test to make a local commit and then push changes up to the repo.
+
+check status of git
+```
+git status
+```
+
+touch a file from within the repo and check the status of git
+```
+touch test.md
+git status
+```
+
+add the file to register a change in the file system and check status of git
+```
+git add test.md
+git status
+```
+
+commit this change locally and check status of git
+```
+git commit -m "testing"
+git status
+```
+The response should be: "Your branch is ahead of 'origin/master' by 1 commit"
+
+Now push back up to the repo on github, ie 'origin/master'
+```
+git push
+```
+should get prompted for username and password first time, stored thereafter. 
+
+
 <a name="github"/>
 ## GitHub
 
