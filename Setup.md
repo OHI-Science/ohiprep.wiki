@@ -34,12 +34,12 @@ We use a combination of GitHub and RStudio software because of these [Software F
 <a name="git_mac"/>
 ### Git on Mac
 
-[*git* on Mac](https://github.com/OHI-Science/ohimanual/blob/master/tutorials/git_mac.md)
+[*git* on Mac](https://github.com/OHI-Science/ohimanual/blob/master/tutorials/git_mac.md#git-on-mac)
 
 <a name="git_windows"/>
 ### Git on Windows
 
-[*git* on Windows](https://github.com/OHI-Science/ohimanual/blob/master/tutorials/git_mac.md)
+[*git* on Windows](https://github.com/OHI-Science/ohimanual/blob/master/tutorials/git_windows.md#git-on-windows)
 
 <a name="git_identity"/>
 ### Setup Git Identity
