@@ -58,7 +58,7 @@ You can check settings with the following:
 git config --list
 ```
 
-It is also possible to set permissions for a specific repo instead of 'globally'. 
+**It is also possible to set permissions for a specific repo instead of 'globally'**. 
 
 First, change to your home directory, then make a directory to store github repositories, aka repos:
 ```
