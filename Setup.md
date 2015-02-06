@@ -197,7 +197,7 @@ On Windows, [map a network drive](http://www.wikihow.com/Map-a-Network-Drive) to
 
 Mount shares on `neptune.nceas.ucsb.edu` from any online connection outside NCEAS and get access to UCSB subscribed journals online using the UCSB virtual private network (VPN), which requires:
    - [UCSBNetID](https://secure.identity.ucsb.edu/manager/) with [affiliate option](http://www.identity.ucsb.edu/customers/affiliates/)
-   - [UCSB VPN client software](http://www.oit.ucsb.edu/network_services/VPN_service/get_connected.asp)
+   - [UCSB VPN client software](http://www.ets.ucsb.edu/services/campus-vpn/what-vpn)
 
 Note from Melanie: On Windows 8, due to increased security, you need to install the OpenVPN GUI client and then configure it to run as administrator prior to running that "configuration" file.  Then restart everything.
 
